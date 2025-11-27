@@ -3,7 +3,7 @@
 **Privacy-first API that removes personal information from text and JSON before sending to ChatGPT, Claude, or any LLM.**
 
 📖 **API Documentation:** https://masker.kikuai.dev/docs  
-💚 **Health Check:** https://masker.kikuai.dev/health
+🌐 **Landing Page:** https://kikuai-lab.github.io/masker/
 
 ---
 
