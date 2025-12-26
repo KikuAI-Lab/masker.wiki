@@ -62,6 +62,7 @@ curl -X POST "https://masker.kikuai.dev/v1/redact" \
 - [**LLM Proxy (NEW)**](LLM-Proxy) - OpenAI-compatible gateway
 - [Error Codes](Error-Codes)
 - [JSON Mode Guide](JSON-Mode)
+- [**Stateless Architecture**](Stateless-Architecture)
 - [Rate Limits](Rate-Limits)
 - [Privacy Policy](Privacy-Policy)
 
