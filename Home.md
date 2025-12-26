@@ -89,7 +89,7 @@ curl -X POST "https://masker.kikuai.dev/v1/redact" \
 
 ## License
 
-MIT
+AGPL-3.0
 
 ---
 
